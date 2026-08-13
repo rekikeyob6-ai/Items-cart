@@ -1,105 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Circuit Lab Electronics</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circuit Lab Electronics</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<header>
-    <div>
-        <h2>Circuit Lab Electronics</h2>
+  <div class="container">
+    <header>
+      <div class="header-title">
+        <h1>Circuit Lab Electronics</h1>
         <p>Educational Reference UI & Reactive State Store</p>
+      </div>
+      <button class="cart-badge-btn" id="cart-header-btn">Cart Items: 2</button>
+    </header>
+
+    <div class="main-content">
+    
+      <div>
+        <div class="section-header">
+          <h2>Available Hardware</h2>
+          <span>6 Items Loaded</span>
+        </div>
+        <div class="products-grid" id="products-grid"></div>
+      </div>
+
+      
+      <div class="cart-sidebar">
+        <h3>Shopping Cart</h3>
+        <div id="cart-container"></div>
+      </div>
     </div>
+  </div>
 
-    <button class="cart-btn">
-        Cart Items: <span id="cartCount">0</span>
-    </button>
-</header>
-
-<main>
-
-<section class="products">
-
-<h3>Available Hardware</h3>
-
-<div class="grid">
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">PERIPHERALS</p>
-<h4>Mechanical Keyboard</h4>
-<p>RGB Mechanical Keyboard</p>
-<h2>$89.99</h2>
-<button onclick="addCart(89.99)">Add to Cart</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">PERIPHERALS</p>
-<h4>Wireless Mouse</h4>
-<p>Comfortable Wireless Mouse</p>
-<h2>$49.50</h2>
-<button onclick="addCart(49.50)">Add to Cart</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">MONITOR</p>
-<h4>4K Monitor</h4>
-<p>Ultra HD Display</p>
-<h2>$329.00</h2>
-<button onclick="addCart(329)">Add to Cart</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">AUDIO</p>
-<h4>Headphones</h4>
-<p>Noise Cancelling</p>
-<h2>$120.00</h2>
-<button onclick="addCart(120)">Add to Cart</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">STORAGE</p>
-<h4>SSD 1TB</h4>
-<p>Fast NVMe SSD</p>
-<h2>$159.00</h2>
-<button onclick="addCart(159)">Add to Cart</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/250x170" alt="">
-<p class="category">ACCESSORY</p>
-<h4>USB-C Dock</h4>
-<p>11-in-1 Dock</p>
-<h2>$89.00</h2>
-<button onclick="addCart(89)">Add to Cart</button>
-</div>
-
-</div>
-
-</section>
-
-<aside class="cart">
-
-<h2>Shopping Cart</h2>
-
-<p>Total Units: <span id="units">0</span></p>
-
-<h3>Total Price: $<span id="price">0.00</span></h3>
-
-<button class="clear" onclick="clearCart()">Clear Cart</button>
-
-</aside>
-
-</main>
-
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
